@@ -28,7 +28,7 @@ Welcome to the git_test wiki!
    * 용어 2-1
 
 # 문서 링크
-[TEST1](https://github.com)
-[테스트 링크](http://www.naver.com)
-[위키 문서](https://github.com/SongSunHo/git_test/wiki/위키생성)
+[[TEST1](https://github.com)]
+[[테스트 링크](http://www.naver.com)]
+[[위키 문서](https://github.com/SongSunHo/git_test/wiki/위키생성)]
 
